@@ -1,6 +1,6 @@
 # Privacy Policy — iQIYI Full View
 
-**Last updated:** 2026-03-18
+**Last updated:** 2026-12-23
 
 ## Overview
 
@@ -23,7 +23,6 @@ The extension operates entirely within your browser. It injects a content script
 
 ## Permissions
 
-- **Scripting:** Used to register a content script in the page's main world, which is required to detect and manipulate the video player DOM elements.
 - **Host permissions (iq.com, iqiyi.com, linetv.tw):** Required to inject the content script and CSS on iQIYI and LINE TV video pages. No other websites are accessed.
 
 ## Changes to This Policy

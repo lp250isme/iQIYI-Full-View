@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "__MSG_extName__",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "__MSG_extDescription__",
   "default_locale": "en",
   "icons": {
@@ -19,7 +19,6 @@
     "default_title": "__MSG_extName__",
     "default_popup": "popup.html"
   },
-  "permissions": ["scripting"],
   "host_permissions": [
     "*://iq.com/*",
     "*://*.iq.com/*",
@@ -27,9 +26,6 @@
     "*://*.iqiyi.com/*",
     "*://*.linetv.tw/*"
   ],
-  "background": {
-    "service_worker": "background.js"
-  },
   "content_scripts": [
     {
       "matches": [
@@ -40,7 +36,8 @@
         "*://*.linetv.tw/*"
       ],
       "css": ["content.css"],
-      "run_at": "document_idle"
+      "js": ["content-script.js"],
+      "run_at": "document_start"
     }
   ]
 }

@@ -31,7 +31,7 @@ iQIYI's web player only offers **native browser fullscreen** — which hides you
 - 🎞️ **iQIYI + LINE TV** — works on the international **iq.com**, the China **iqiyi.com**, and **LINE TV** (linetv.tw).
 - 🌐 **Bilingual** — UI follows your browser language (English / 繁體中文).
 - 🔒 **Zero data collected** — no tracking, no accounts, no servers. Everything runs locally.
-- 🪶 **Featherweight** — Manifest V3, `scripting` permission only, no remote code.
+- 🪶 **Featherweight** — Manifest V3, no background process, runs only on the supported sites, no remote code.
 
 ### 🎯 Why it exists
 
@@ -97,7 +97,7 @@ MIT
 - 🎞️ **愛奇藝＋LINE TV** — 國際版 **iq.com**、中國版 **iqiyi.com**，以及 **LINE TV**（linetv.tw）。
 - 🌐 **雙語** — 介面跟著瀏覽器語言（English / 繁體中文）。
 - 🔒 **完全不收集資料** — 不追蹤、不需帳號、不連伺服器，一切都在本機執行。
-- 🪶 **極輕量** — Manifest V3、僅用 `scripting` 權限、無遠端程式碼。
+- 🪶 **極輕量** — Manifest V3、沒有背景程式、只在支援的網站執行、無遠端程式碼。
 
 ### 🎯 為什麼做這個
 

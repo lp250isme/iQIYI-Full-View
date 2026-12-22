@@ -118,7 +118,8 @@ if (!window.__iqiyiInlineFsLoaded) {
 
       if (event.code === "KeyF" && !event.ctrlKey && !event.metaKey && !event.altKey) {
         event.preventDefault();
-        event.stopPropagation();
+        // Immediate: also blocks a leftover 1.2.0 registration from toggling twice
+        event.stopImmediatePropagation();
         toggleInlineFullscreen();
       }
     },
